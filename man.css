@@ -1,0 +1,170 @@
+body {
+  margin: 0;
+  font-family: "Comic Sans MS", "Trebuchet MS", sans-serif;
+  background: linear-gradient(135deg, #ffecd2, #fcb69f, #a1c4fd, #c2ffd8);
+  background-size: 400% 400%;
+  animation: fundoAnimado 12s ease infinite;
+  color: #4a2c2a;
+}
+
+@keyframes fundoAnimado {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+form {
+  width: 85%;
+  max-width: 700px;
+  margin: 40px auto;
+  background: rgba(255, 255, 255, 0.92);
+  padding: 30px;
+  border-radius: 25px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  border: 4px dashed #ff8fab;
+}
+
+fieldset {
+  border: 3px solid #a0c4ff;
+  border-radius: 20px;
+  margin-bottom: 20px;
+  padding: 20px;
+  background: #fdfdfd;
+  box-shadow: 4px 4px 0 #ffd6a5;
+}
+
+
+
+legend {
+  background: #ffafcc;
+  color: #5a189a;
+  padding: 8px 16px;
+  border-radius: 15px;
+  font-weight: bold;
+  font-size: 1.1rem;
+  box-shadow: 2px 2px 0 #bde0fe;
+}
+
+label {
+  display: inline-block;
+  margin-bottom: 8px;
+  font-weight: bold;
+  color: #6a4c93;
+}
+
+input,
+select,
+textarea,
+button {
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="date"],
+input[type="file"],
+select,
+textarea {
+  width: 100%;
+  max-width: 100%;
+  padding: 12px;
+  margin-top: 5px;
+  border: 2px solid #cdb4db;
+  border-radius: 12px;
+  background: #fffafc;
+  box-sizing: border-box;
+  transition: 0.3s ease;
+}
+
+textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: #ff70a6;
+  box-shadow: 0 0 10px rgba(255, 112, 166, 0.35);
+  background: #ffffff;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+  margin-right: 6px;
+  transform: scale(1.2);
+  accent-color: #ff70a6;
+}
+
+input[type="range"] {
+  width: 100%;
+  accent-color: #8338ec;
+  margin-top: 10px;
+}
+
+input[type="color"] {
+  width: 70px;
+  height: 45px;
+  padding: 4px;
+  border: 2px solid #cdb4db;
+  border-radius: 10px;
+  background: white;
+  cursor: pointer;
+}
+
+button {
+  padding: 12px 22px;
+  margin-right: 10px;
+  border: none;
+  border-radius: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+button[type="submit"] {
+  background: #80ed99;
+  color: #1b4332;
+  box-shadow: 0 4px 0 #57cc99;
+}
+
+button[type="reset"] {
+  background: #ffd166;
+  color: #6b3e00;
+  box-shadow: 0 4px 0 #fcbf49;
+}
+
+button:hover {
+  transform: translateY(-2px) scale(1.03);
+}
+
+button:active {
+  transform: translateY(1px);
+  box-shadow: none;
+}
+
+/* Deixa os grupos com radio e checkbox mais leves visualmente */
+input[type="radio"] + *,
+input[type="checkbox"] + * {
+  margin-right: 15px;
+}
+
+/* Responsividade */
+@media (max-width: 600px) {
+  form {
+    width: 92%;
+    padding: 20px;
+  }
+
+  legend {
+    font-size: 1rem;
+  }
+
+  button {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+}
